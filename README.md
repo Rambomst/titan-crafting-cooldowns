@@ -79,8 +79,9 @@ The options hold for all your characters.
 
 ## Install
 
-Install it from [Wago Addons](https://addons.wago.io/addons/titan-panel-crafting-cooldowns), by hand or with an
-addon manager, or extract the zip from the newest
+Install it from [CurseForge](https://www.curseforge.com/wow/addons/titan-panel-crafting-cooldowns) or
+[Wago Addons](https://addons.wago.io/addons/titan-panel-crafting-cooldowns), by hand or with an addon manager, or
+extract the zip from the newest
 [release](https://github.com/Rambomst/titan-crafting-cooldowns/releases) into
 `World of Warcraft/_forever_/Interface/AddOns`, next to Titan Panel.
 
