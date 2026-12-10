@@ -1,0 +1,14 @@
+package-as: TitanCraftingCooldowns
+
+# CurseForge relation, so the CurseForge app installs Titan Panel along with the plugin.
+required-dependencies:
+  - titan-panel
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - docs
+  - media
+  - tests

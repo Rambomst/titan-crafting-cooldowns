@@ -1,0 +1,51 @@
+-- Recipe, spell and item names come from the client, so they follow the game's language. The rest is English.
+local _, ns = ...
+
+local L = {}
+ns.L = L
+
+L.TITLE = "Titan Panel [Crafting Cooldowns]"
+L.NAME = "Crafting Cooldowns"
+L.LABEL = "Cooldowns: "
+L.NONE = "none yet"
+L.READY = "Ready"
+-- Bar text: "Mooncloth ready", "Mooncloth 3d 4h"; an alt's first name in brackets; "+2" for two more ready.
+L.BAR_READY = "%s ready"
+L.BAR_LEFT = "%s %s"
+L.BAR_ALT = "%s (%s)"
+L.BAR_MORE = "%s +%d"
+L.TIME_DAYS = "%dd %dh"
+L.TIME_HOURS = "%dh %dm"
+L.TIME_MINUTES = "%dm"
+L.TIME_UNDER_MINUTE = "<1m"
+-- os.date format for when a cooldown is ready, in the tooltip.
+L.READY_AT = "%a %H:%M"
+-- Tooltip reagent line: "Felcloth 6/2", what the character has and what one craft takes.
+L.REAGENT = "%s %d/%d"
+L.CHAT_PREFIX = "Crafting Cooldowns: "
+L.CHAT_READY = "%s is ready."
+L.CHAT_READY_ON = "%s is ready on %s."
+L.CHAT_SOON = "%s is ready in %s."
+L.CHAT_SOON_ON = "%s is ready on %s in %s."
+L.CHAT_LOGIN = "Ready now: %s."
+L.CHAT_FOUND = "Now tracking %s, which has a cooldown."
+L.ON = "%s (%s)"
+L.TRANSMUTE = "Transmute"
+L.SALT_SHAKER = "Salt Shaker"
+L.SNOWMASTER = "Snowmaster 9000"
+L.DEDICATED_STUDY = "Dedicated Study"
+L.EMPTY_1 = "No crafting cooldowns seen yet."
+L.EMPTY_2 = "Open the profession that has one once on each crafter."
+L.HINT_OPEN = "Left-click: open the recipe"
+L.HINT_MENU = "Right-click: options"
+L.MENU_CHAT = "Chat message when one is ready"
+L.MENU_SOUND = "Sound when one is ready"
+L.MENU_FLASH = "Flash the taskbar icon when one is ready"
+L.MENU_LOGIN = "Remind at login while one is ready"
+L.MENU_HEADS_UP = "Heads-up before one is ready"
+L.MENU_HEADS_UP_OFF = "Off"
+L.MENU_HEADS_UP_15 = "15 minutes before"
+L.MENU_HEADS_UP_60 = "1 hour before"
+L.MENU_ONLY_ME = "Only this character"
+L.MENU_SHOW = "Cooldowns to show"
+L.MENU_FORGET = "Forget a character"

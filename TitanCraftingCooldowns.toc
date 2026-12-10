@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Titan Panel [Crafting Cooldowns]
+## Notes: Crafting cooldowns on your Titan Panel bar: Mooncloth, transmutes, Salt Shaker and Dedicated Study, for every character.
+## Author: rambomst
+## Version: @project-version@
+## Dependencies: Titan
+## SavedVariables: TitanCraftingCooldownsDB
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+
+Locale.lua
+Data.lua
+Track.lua
+Plugin.lua
+Core.lua

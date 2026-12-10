@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454a57"/>
+      <stop offset="1" stop-color="#121419"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0a0"/>
+      <stop offset="0.55" stop-color="#ffd100"/>
+      <stop offset="1" stop-color="#e09a00"/>
+    </linearGradient>
+    <linearGradient id="slot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fd0e6"/>
+      <stop offset="1" stop-color="#1a6fb0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4fdff"/>
+      <stop offset="1" stop-color="#c9e9f0"/>
+    </linearGradient>
+    <clipPath id="inner">
+      <rect x="96" y="96" width="208" height="208" rx="14"/>
+    </clipPath>
+  </defs>
+  <rect width="400" height="400" rx="72" fill="url(#bg)"/>
+
+  <!-- an action button: gold frame, a flask in the slot -->
+  <rect x="64" y="64" width="272" height="272" rx="32" fill="url(#gold)" stroke="#0c1020" stroke-width="12"/>
+  <rect x="96" y="96" width="208" height="208" rx="14" fill="url(#slot)"/>
+  <path d="M176 118 L224 118 L224 162 A66 66 0 1 1 176 162 Z" fill="url(#glass)"/>
+  <path d="M136 224 Q168 212 200 224 T264 224 A66 66 0 0 1 136 224 Z" fill="#7b3fd6"/>
+  <path d="M176 118 L224 118 L224 162 A66 66 0 1 1 176 162 Z" fill="none" stroke="#0c1020" stroke-width="10"
+        stroke-linejoin="round"/>
+
+  <!-- the game's cooldown wipe, with its last quarter still to run -->
+  <g clip-path="url(#inner)">
+    <path d="M200 200 L200 0 L400 0 L400 400 L0 400 L0 200 Z" fill="#04060c" opacity="0.72"/>
+    <path d="M200 200 L200 80 M200 200 L80 200" stroke="#fff4c0" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="96" y="96" width="208" height="208" rx="14" fill="none" stroke="#0c1020" stroke-width="10"/>
+</svg>
