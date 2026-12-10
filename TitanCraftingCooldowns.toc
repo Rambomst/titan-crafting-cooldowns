@@ -6,6 +6,7 @@
 ## Dependencies: Titan
 ## SavedVariables: TitanCraftingCooldownsDB
 ## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+## X-Wago-ID: b6XywOKp
 
 Locale.lua
 Data.lua
