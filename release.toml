@@ -1,0 +1,12 @@
+schema = 1
+name = "Titan Panel [Crafting Cooldowns]"
+repository = "Rambomst/titan-crafting-cooldowns"
+changelog = "CHANGELOG.md"
+
+[package]
+folder = "TitanCraftingCooldowns"
+suffix = "-forever"
+files = ["TitanCraftingCooldowns.toc", "Core.lua", "Data.lua", "Locale.lua", "Plugin.lua", "Track.lua", "LICENSE"]
+toc = "TitanCraftingCooldowns.toc"
+flavor = "forever"
+interface = 16001

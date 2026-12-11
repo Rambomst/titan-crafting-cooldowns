@@ -38,3 +38,5 @@ jobs:
         run: tests/titan.sh
       - name: Run the tests
         run: tests/run.sh
+      - name: Test release tooling
+        run: python3 -m unittest discover -s .github/tests -v
